@@ -1,4 +1,4 @@
-# RBAC System — Full Stack Technical Assessment
+# RBAC System 
 
 A complete **User Management & Role-Based Access Control (RBAC)** system built with Django REST Framework on the backend and React + Vite on the frontend.
 
